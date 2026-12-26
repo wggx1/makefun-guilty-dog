@@ -1,3 +1,4 @@
+# Entry program for a make.fun bounty.
 """Write the entry image to /output/entry.png (JPEG bytes, accepted by the gate)."""
 import os
 import shutil
